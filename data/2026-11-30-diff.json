@@ -1,0 +1,42 @@
+{
+ "added": [
+  {
+   "symbol": "POWB",
+   "name": "PowerBank Corporation - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "POWB"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "CDROW",
+   "name": "Codere Online Luxembourg, S.A. - Warrants",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "CDROW"
+  },
+  {
+   "symbol": "BOW",
+   "name": "Bowhead Specialty Holdings Inc. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BOW"
+  },
+  {
+   "symbol": "PBK",
+   "name": "PowerBank Corporation - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "PBK"
+  },
+  {
+   "symbol": "ATLCL",
+   "name": "Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ATLCL"
+  },
+  {
+   "symbol": "DV",
+   "name": "DoubleVerify Holdings, Inc. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "DV"
+  }
+ ]
+}
