@@ -1,0 +1,332 @@
+{
+ "added": [
+  {
+   "symbol": "AVTC",
+   "name": "Aventus Capital Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "AVTC.V",
+   "instruments": [
+    {
+     "name": "Aventus Capital Inc.",
+     "symbol": "AVTC"
+    }
+   ]
+  },
+  {
+   "symbol": "NFTR",
+   "name": "NFTR Technologies Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "NFTR.V",
+   "instruments": [
+    {
+     "name": "NFTR Technologies Inc.",
+     "symbol": "NFTR"
+    }
+   ]
+  },
+  {
+   "symbol": "DJBL",
+   "name": "Desjardins Balanced ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "DJBL.TO",
+   "instruments": [
+    {
+     "name": "Desjardins Blncd ETF",
+     "symbol": "DJBL"
+    }
+   ]
+  },
+  {
+   "symbol": "DJCN",
+   "name": "Desjardins Conservative ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "DJCN.TO",
+   "instruments": [
+    {
+     "name": "Desjardins Cons ETF",
+     "symbol": "DJCN"
+    }
+   ]
+  },
+  {
+   "symbol": "DJEQ",
+   "name": "Desjardins Equity ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "DJEQ.TO",
+   "instruments": [
+    {
+     "name": "Desjardins Equity E",
+     "symbol": "DJEQ"
+    }
+   ]
+  },
+  {
+   "symbol": "DJGR",
+   "name": "Desjardins Growth ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "DJGR.TO",
+   "instruments": [
+    {
+     "name": "Desjardins Growth E",
+     "symbol": "DJGR"
+    }
+   ]
+  },
+  {
+   "symbol": "DUHY",
+   "name": "Desjardins US High Yield Bond Index ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "DUHY.TO",
+   "instruments": [
+    {
+     "name": "Desjardins US H Y B ",
+     "symbol": "DUHY"
+    }
+   ]
+  },
+  {
+   "symbol": "COPX",
+   "name": "Global X Copper Miners Index ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "COPX.TO",
+   "instruments": [
+    {
+     "name": "GblX Copper Ppd InxA",
+     "symbol": "COPX"
+    }
+   ]
+  },
+  {
+   "symbol": "LITX",
+   "name": "Global X Lithium \u0026 Battery Tech Index ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "LITX.TO",
+   "instruments": [
+    {
+     "name": "GblX LithiumProd Inx",
+     "symbol": "LITX"
+    }
+   ]
+  },
+  {
+   "symbol": "BOTZ",
+   "name": "Global X Robotics \u0026 Artificial Intelligence Index ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "BOTZ.TO",
+   "instruments": [
+    {
+     "name": "GblX Robotics\u0026AI Ind",
+     "symbol": "BOTZ"
+    },
+    {
+     "name": "GblX Robot\u0026AI Inx US",
+     "symbol": "BOTZ.U"
+    }
+   ]
+  },
+  {
+   "symbol": "URA",
+   "name": "Global X Uranium Index ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "URA.TO",
+   "instruments": [
+    {
+     "name": "GblX Uranium Inx E A",
+     "symbol": "URA"
+    }
+   ]
+  },
+  {
+   "symbol": "NAU",
+   "name": "NevGold Corp.",
+   "exchange": "TSX",
+   "yahoo_symbol": "NAU.TO",
+   "instruments": [
+    {
+     "name": "NevGold Corp",
+     "symbol": "NAU"
+    }
+   ]
+  },
+  {
+   "symbol": "VEM",
+   "name": "Vanguard FTSE Emerging Markets All Cap Index Direct ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "VEM.TO",
+   "instruments": [
+    {
+     "name": "Vanguard FTSE EM A C",
+     "symbol": "VEM"
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "VAL.W",
+   "name": "Valaris Limited Warrants",
+   "exchange": "NYSE",
+   "yahoo_symbol": "VAL.W"
+  },
+  {
+   "symbol": "COPP",
+   "name": "Global X Copper Producers Index ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "COPP.TO",
+   "instruments": [
+    {
+     "name": "GblX Copper Ppd InxA",
+     "symbol": "COPP"
+    }
+   ]
+  },
+  {
+   "symbol": "PSNL",
+   "name": "Personalis, Inc. - Common Stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "PSNL"
+  },
+  {
+   "symbol": "HFSP",
+   "name": "TradersAI Large Cap Equity \u0026 Cash ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "HFSP"
+  },
+  {
+   "symbol": "AVTS",
+   "name": "Aventus Capital Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "AVTS.V",
+   "instruments": [
+    {
+     "name": "Aventus Capital Inc.",
+     "symbol": "AVTS"
+    }
+   ]
+  },
+  {
+   "symbol": "VAL",
+   "name": "Valaris Limited Common Shares",
+   "exchange": "NYSE",
+   "yahoo_symbol": "VAL"
+  },
+  {
+   "symbol": "DSGR",
+   "name": "Distribution Solutions Group, Inc. - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "DSGR"
+  },
+  {
+   "symbol": "PBT",
+   "name": "Permian Basin Royalty Trust Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "PBT"
+  },
+  {
+   "symbol": "SST",
+   "name": "System1, Inc. Class A Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "SST"
+  },
+  {
+   "symbol": "GRABW",
+   "name": "Grab Holdings Limited - Warrant",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "GRABW"
+  },
+  {
+   "symbol": "RBOT",
+   "name": "Global X Robotics \u0026 AI Index ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "RBOT.TO",
+   "instruments": [
+    {
+     "name": "GblX Robotics\u0026AI Ind",
+     "symbol": "RBOT"
+    },
+    {
+     "name": "GblX Robot\u0026AI Inx US",
+     "symbol": "RBOT.U"
+    }
+   ]
+  },
+  {
+   "symbol": "CRMT",
+   "name": "America's Car-Mart, Inc. - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "CRMT"
+  },
+  {
+   "symbol": "HZO",
+   "name": "MarineMax, Inc.  (FL) Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "HZO"
+  },
+  {
+   "symbol": "NAU",
+   "name": "Nevgold Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "NAU.V",
+   "instruments": [
+    {
+     "name": "Nevgold Corp.",
+     "symbol": "NAU"
+    }
+   ]
+  },
+  {
+   "symbol": "HURA",
+   "name": "Global X Uranium Index ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "HURA.TO",
+   "instruments": [
+    {
+     "name": "GblX Uranium Inx E A",
+     "symbol": "HURA"
+    }
+   ]
+  },
+  {
+   "symbol": "JWEL",
+   "name": "Jamieson Wellness Inc.",
+   "exchange": "TSX",
+   "yahoo_symbol": "JWEL.TO",
+   "instruments": [
+    {
+     "name": "Jamieson Wellness",
+     "symbol": "JWEL"
+    }
+   ]
+  },
+  {
+   "symbol": "NG",
+   "name": "Novagold Resources Inc.",
+   "exchange": "NYSE MKT",
+   "yahoo_symbol": "NG"
+  },
+  {
+   "symbol": "AES",
+   "name": "The AES Corporation Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "AES"
+  },
+  {
+   "symbol": "HLIT",
+   "name": "Global X Lithium Producers Index ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "HLIT.TO",
+   "instruments": [
+    {
+     "name": "GblX LithiumProd Inx",
+     "symbol": "HLIT"
+    }
+   ]
+  },
+  {
+   "symbol": "NMZ.R",
+   "name": "Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",
+   "exchange": "NYSE",
+   "yahoo_symbol": "NMZ.R"
+  }
+ ]
+}
