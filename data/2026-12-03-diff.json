@@ -1,0 +1,240 @@
+{
+ "added": [
+  {
+   "symbol": "ANVL",
+   "name": "Anvil Gold \u0026 Copper Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "ANVL.V",
+   "instruments": [
+    {
+     "name": "Anvil Gold \u0026 Copper Inc.",
+     "symbol": "ANVL"
+    }
+   ]
+  },
+  {
+   "symbol": "BGG",
+   "name": "BG Gold Corporation",
+   "exchange": "TSX",
+   "yahoo_symbol": "BGG.TO",
+   "instruments": [
+    {
+     "name": "BG Gold Corporation",
+     "symbol": "BGG"
+    }
+   ]
+  },
+  {
+   "symbol": "BNCC",
+   "name": "Brookfield Canada Corporation",
+   "exchange": "TSX",
+   "yahoo_symbol": "BNCC.TO",
+   "instruments": [
+    {
+     "name": "Brookfield Canada Cr",
+     "symbol": "BNCC"
+    }
+   ]
+  },
+  {
+   "symbol": "EUHI",
+   "name": "Ninepoint Enhanced Canadian Utilities HighShares ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "EUHI.TO",
+   "instruments": [
+    {
+     "name": "Ninepoint En Cd U HS",
+     "symbol": "EUHI"
+    }
+   ]
+  },
+  {
+   "symbol": "EPHI",
+   "name": "Ninepoint Enhanced Global Commodity Producers HighShares ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "EPHI.TO",
+   "instruments": [
+    {
+     "name": "Ninepoint EhGlC P HS",
+     "symbol": "EPHI"
+    }
+   ]
+  },
+  {
+   "symbol": "EQHI",
+   "name": "Ninepoint Enhanced Global Technology HighShares ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "EQHI.TO",
+   "instruments": [
+    {
+     "name": "Ninepoint En Gl T HS",
+     "symbol": "EQHI"
+    }
+   ]
+  },
+  {
+   "symbol": "EBHI",
+   "name": "Ninepoint Enhanced U.S. Banks HighShares ETF",
+   "exchange": "TSX",
+   "yahoo_symbol": "EBHI.TO",
+   "instruments": [
+    {
+     "name": "Ninepoint En US B HS",
+     "symbol": "EBHI"
+    }
+   ]
+  },
+  {
+   "symbol": "AGII",
+   "name": "REX AI Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "AGII"
+  },
+  {
+   "symbol": "AGXI",
+   "name": "Ace Green Holdings, Inc. - Common stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "AGXI"
+  },
+  {
+   "symbol": "CGII",
+   "name": "REX Crypto Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CGII"
+  },
+  {
+   "symbol": "ELRY",
+   "name": "Elroy Air, Inc. - Common Stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ELRY"
+  },
+  {
+   "symbol": "ELRYW",
+   "name": "Elroy Air, Inc. - Warrant",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ELRYW"
+  },
+  {
+   "symbol": "FII",
+   "name": "REX FANG \u0026 Innovation Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "FII"
+  },
+  {
+   "symbol": "NDII",
+   "name": "REX Nasdaq-100 Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "NDII"
+  },
+  {
+   "symbol": "NLST",
+   "name": "Netlist, Inc. - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "NLST"
+  },
+  {
+   "symbol": "RACV",
+   "name": "Research Alliance Corporation V - Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "RACV"
+  },
+  {
+   "symbol": "SUPA",
+   "name": "Superplanet, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "SUPA"
+  },
+  {
+   "symbol": "NG",
+   "name": "NovaGold Corp Voting Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "NG"
+  },
+  {
+   "symbol": "PBT",
+   "name": "PBT Land and Minerals, Inc. Class A Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "PBT"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "PIIIW",
+   "name": "P3 Health Partners Inc. - Warrant",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "PIIIW"
+  },
+  {
+   "symbol": "CINGW",
+   "name": "Cingulate Inc. - Warrants",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "CINGW"
+  },
+  {
+   "symbol": "IPXGU",
+   "name": "Inection Point Acquisition Corp. VII  - Unit",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXGU"
+  },
+  {
+   "symbol": "BNT",
+   "name": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BNT"
+  },
+  {
+   "symbol": "XPLR",
+   "name": "Xplore Resources Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "XPLR.V",
+   "instruments": [
+    {
+     "name": "Xplore Resources Corp.",
+     "symbol": "XPLR"
+    }
+   ]
+  },
+  {
+   "symbol": "IPXG",
+   "name": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXG"
+  },
+  {
+   "symbol": "IPXGW",
+   "name": "Inection Point Acquisition Corp. VII  - Warrant",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXGW"
+  },
+  {
+   "symbol": "SLE",
+   "name": "Super League Enterprise, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "SLE"
+  },
+  {
+   "symbol": "BZFDW",
+   "name": "BuzzFeed, Inc. - Warrant",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "BZFDW"
+  },
+  {
+   "symbol": "BNT",
+   "name": "Brookfield Wealth Solutions Ltd.",
+   "exchange": "TSX",
+   "yahoo_symbol": "BNT.TO",
+   "instruments": [
+    {
+     "name": "Brookfld Wlth SolLtd",
+     "symbol": "BNT"
+    }
+   ]
+  },
+  {
+   "symbol": "TECH",
+   "name": "Bio-Techne Corp - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "TECH"
+  }
+ ]
+}
