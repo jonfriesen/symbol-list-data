@@ -1,0 +1,202 @@
+{
+ "added": [
+  {
+   "symbol": "BNPR.PF.A",
+   "name": "Brookfield Corporation",
+   "exchange": "TSX",
+   "yahoo_symbol": "BNPR.PF.A.TO",
+   "instruments": [
+    {
+     "name": "Brookfld Corp. Pr 32",
+     "symbol": "BNPR.PF.A"
+    },
+    {
+     "name": "Brookfld Corp. Pr 34",
+     "symbol": "BNPR.PF.B"
+    },
+    {
+     "name": "Brookfld Corp. Pr 36",
+     "symbol": "BNPR.PF.C"
+    },
+    {
+     "name": "Brookfld Corp. Pr 37",
+     "symbol": "BNPR.PF.D"
+    },
+    {
+     "name": "Brookfld Corp. Pr 38",
+     "symbol": "BNPR.PF.E"
+    },
+    {
+     "name": "Brookfld Corp Pr 40",
+     "symbol": "BNPR.PF.F"
+    },
+    {
+     "name": "Brookfld Corp. Pr 42",
+     "symbol": "BNPR.PF.G"
+    },
+    {
+     "name": "Brookfld Corp. Pr 46",
+     "symbol": "BNPR.PF.I"
+    },
+    {
+     "name": "Brookfld Corp. Pr 48",
+     "symbol": "BNPR.PF.J"
+    },
+    {
+     "name": "Brookfield CoA PR54",
+     "symbol": "BNPR.PF.M"
+    },
+    {
+     "name": "Brookfield Crp Sr 56",
+     "symbol": "BNPR.PF.N"
+    },
+    {
+     "name": "Brookfld Corp Pr 2",
+     "symbol": "BNPR.PR.B"
+    },
+    {
+     "name": "Brookfld Corp Pr 4",
+     "symbol": "BNPR.PR.C"
+    },
+    {
+     "name": "Brookfld Corp Pr 13",
+     "symbol": "BNPR.PR.K"
+    },
+    {
+     "name": "Brookfld Corp Pr 17",
+     "symbol": "BNPR.PR.M"
+    },
+    {
+     "name": "Brookfld Corp Pr 18",
+     "symbol": "BNPR.PR.N"
+    },
+    {
+     "name": "Brookfld Corp. Pr 24",
+     "symbol": "BNPR.PR.R"
+    },
+    {
+     "name": "Brookfld Corp. Pr 26",
+     "symbol": "BNPR.PR.T"
+    },
+    {
+     "name": "Brookfld Corp. Pr 28",
+     "symbol": "BNPR.PR.X"
+    },
+    {
+     "name": "Brookfld Corp. Pr 30",
+     "symbol": "BNPR.PR.Z"
+    }
+   ]
+  },
+  {
+   "symbol": "FBLLU",
+   "name": "Football Manager SPAC Inc. - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "FBLLU"
+  },
+  {
+   "symbol": "FDVS",
+   "name": "Foodverse Holding Limited - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "FDVS"
+  },
+  {
+   "symbol": "PFDM",
+   "name": "Pathfinder Disciplined Midcap Equity ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "PFDM"
+  },
+  {
+   "symbol": "XPU",
+   "name": "KICK CPU Index ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "XPU"
+  },
+  {
+   "symbol": "NTH",
+   "name": "Nth Cycle Holdings, Inc. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "NTH"
+  },
+  {
+   "symbol": "NTH.W",
+   "name": "Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
+   "exchange": "NYSE",
+   "yahoo_symbol": "NTH.W"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "GPMT",
+   "name": "Granite Point Mortgage Trust Inc. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "GPMT"
+  },
+  {
+   "symbol": "CPHY",
+   "name": "F/m Compoundr High Yield Bond ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CPHY"
+  },
+  {
+   "symbol": "SITC",
+   "name": "SITE Centers Corp. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "SITC"
+  },
+  {
+   "symbol": "BBAI.W",
+   "name": "BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BBAI.W"
+  },
+  {
+   "symbol": "KCAC.U",
+   "name": "Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",
+   "exchange": "NYSE",
+   "yahoo_symbol": "KCAC.U"
+  },
+  {
+   "symbol": "OXLCZ",
+   "name": "Oxford Lane Capital Corp. - 5.00% Notes due 2027",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "OXLCZ"
+  },
+  {
+   "symbol": "GPMT$A",
+   "name": "Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "GPMT$A"
+  },
+  {
+   "symbol": "NG",
+   "name": "NovaGold Resources Inc.",
+   "exchange": "TSX",
+   "yahoo_symbol": "NG.TO",
+   "instruments": [
+    {
+     "name": "NovaGold Resources J",
+     "symbol": "NG"
+    }
+   ]
+  },
+  {
+   "symbol": "CCHH",
+   "name": "CCH Holdings Ltd - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "CCHH"
+  },
+  {
+   "symbol": "KCAC.W",
+   "name": "Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
+   "exchange": "NYSE",
+   "yahoo_symbol": "KCAC.W"
+  },
+  {
+   "symbol": "KCA.U",
+   "name": "Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",
+   "exchange": "NYSE",
+   "yahoo_symbol": "KCA.U"
+  }
+ ]
+}
