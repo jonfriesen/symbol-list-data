@@ -692,7 +692,6 @@ KALM.P,Kalma Capital Corp.,TSXV,KALM.P.V,Kalma Capital Corp.,KALM.P
 KALO,Kalo Gold Corp.,TSXV,KALO.V,Kalo Gold Corp.,KALO
 KNE,Kane Biotech Inc.,TSXV,KNE.V,Kane Biotech Inc.,KNE
 KAPA,Kapa Gold Inc.,TSXV,KAPA.V,Kapa Gold Inc.,KAPA
-KDA,KDA Group Inc.,TSXV,KDA.V,KDA Group Inc.,KDA
 KEEK,KEEK Social Inc.,TSXV,KEEK.V,KEEK Social Inc.,KEEK
 KKL.P,Kelly Ventures Ltd.,TSXV,KKL.P.V,Kelly Ventures Ltd.,KKL.P
 KLD,Kenorland Minerals Ltd.,TSXV,KLD.V,Kenorland Minerals Ltd.,KLD
@@ -832,6 +831,7 @@ MINK,Mink Ventures Corporation,TSXV,MINK.V,Mink Ventures Corporation,MINK
 MCI,Minnova Corp.,TSXV,MCI.V,Minnova Corp.,MCI
 MSR,Minsud Resources Corp.,TSXV,MSR.V,Minsud Resources Corp.,MSR
 MRZ,Mirasol Resources Ltd.,TSXV,MRZ.V,Mirasol Resources Ltd.,MRZ
+MIA,Mista Resources Inc.,TSXV,MIA.V,Mista Resources Inc.,MIA
 MSG,Mithril Silver and Gold Limited,TSXV,MSG.V,Mithril Silver and Gold Limited,MSG
 MKA,Mkango Magnetic Materials Limited,TSXV,MKA.V,Mkango Magnetic Materials Limited,MKA
 MBO,Mobio Technologies Inc.,TSXV,MBO.V,Mobio Technologies Inc.,MBO
@@ -3941,9 +3941,6 @@ AEYE,"AudioEye, Inc. - Common Stock",NASDAQ Capital Market,AEYE
 AFCG,Advanced Flower Capital Inc. - Common Stock,NASDAQ Global MarketSM,AFCG
 AFDM,First Trust Active Factor International ETF,NASDAQ Global MarketSM,AFDM
 AFEM,First Trust Active Factor Emerging Markets ETF,NASDAQ Global MarketSM,AFEM
-AFJK,"Aimei Health Technology Co., Ltd - Ordinary Share",NASDAQ Global MarketSM,AFJK
-AFJKR,"Aimei Health Technology Co., Ltd - Right",NASDAQ Global MarketSM,AFJKR
-AFJKU,"Aimei Health Technology Co., Ltd - Unit",NASDAQ Global MarketSM,AFJKU
 AFOS,ARS Focused Opportunity Strategy ETF,NASDAQ Global MarketSM,AFOS
 AFRI,Forafric Global PLC - Ordinary Shares,NASDAQ Capital Market,AFRI
 AFRIW,Forafric Global PLC - Warrants,NASDAQ Capital Market,AFRIW
@@ -4432,7 +4429,6 @@ BESO,GSR Crypto Core3 ETF,NASDAQ Global MarketSM,BESO
 BETR,Better Home & Finance Holding Company - Class A Common Stock,NASDAQ Global MarketSM,BETR
 BETRW,Better Home & Finance Holding Company - Warrant,NASDAQ Global MarketSM,BETRW
 BFC,Bank First Corporation - Common Stock,NASDAQ Capital Market,BFC
-BFLR,"BlueFlare, Inc. - Common Stock",NASDAQ Capital Market,BFLR
 BFLX,iShares Flexible Equity Active ETF,NASDAQ Global MarketSM,BFLX
 BFRG,"Bullfrog AI Holdings, Inc. - Common Stock",NASDAQ Capital Market,BFRG
 BFRGW,"Bullfrog AI Holdings, Inc. - Warrants",NASDAQ Capital Market,BFRGW
@@ -5512,10 +5508,12 @@ EXYNW,"Exyn Technologies, Inc. - Warrant",NASDAQ Capital Market,EXYNW
 EYE,"National Vision Holdings, Inc. - Common Stock",NASDAQ Global Select MarketSM,EYE
 EYEG,AB Corporate Bond ETF,NASDAQ Global MarketSM,EYEG
 EYPT,"EyePoint, Inc. - Common Stock",NASDAQ Global MarketSM,EYPT
+EZAI,AlphaDroid NextGen Defensive Momentum ETF,NASDAQ Global MarketSM,EZAI
 EZGO,EZGO Technologies Ltd. - Ordinary Shares,NASDAQ Capital Market,EZGO
 EZMO,AlphaDroid Broad Markets Momentum ETF,NASDAQ Global MarketSM,EZMO
 EZPW,"EZCORP, Inc. - Class A Non-Voting Common Stock",NASDAQ Global Select MarketSM,EZPW
 EZRO,AlphaDroid Defensive Sector Rotation ETF,NASDAQ Global MarketSM,EZRO
+EZSX,AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF,NASDAQ Global MarketSM,EZSX
 FA,First Advantage Corporation - Common Stock,NASDAQ Global Select MarketSM,FA
 FAAA,Fidelity AAA CLO ETF,NASDAQ Global MarketSM,FAAA
 FAAR,First Trust Alternative Absolute Return Strategy ETF,NASDAQ Global MarketSM,FAAR
@@ -6483,7 +6481,6 @@ JANX,"Janux Therapeutics, Inc. - Common Stock",NASDAQ Global MarketSM,JANX
 JAPN,Horizon Kinetics Japan Owner Operator ETF,NASDAQ Global MarketSM,JAPN
 JATT,JATT II Acquisition Corp - Ordinary Shares,NASDAQ Global MarketSM,JATT
 JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,NASDAQ Global Select MarketSM,JAZZ
-JBDI,JBDI Holdings Limited - Class A Ordinary Shares,NASDAQ Capital Market,JBDI
 JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",NASDAQ Global Select MarketSM,JBHT
 JBIO,"Jade Biosciences, Inc. - Common Stock",NASDAQ Capital Market,JBIO
 JBLU,JetBlue Airways Corporation - Common Stock,NASDAQ Global Select MarketSM,JBLU
@@ -6611,7 +6608,7 @@ KRNY,Kearny Financial - Common Stock,NASDAQ Global Select MarketSM,KRNY
 KROP,Global X AgTech & Food Innovation ETF,NASDAQ Global MarketSM,KROP
 KROS,"Keros Therapeutics, Inc. - common stock",NASDAQ Global MarketSM,KROS
 KRRO,"Korro Bio, Inc. - Common Stock",NASDAQ Capital Market,KRRO
-KRSA,"Korsana Biosciences, Inc. - Common Stock",NASDAQ Capital Market,KRSA
+KRSA,"Korsana Biosciences, Inc. - Ordinary Shares",NASDAQ Capital Market,KRSA
 KRT,Karat Packaging Inc. - Common Stock,NASDAQ Global Select MarketSM,KRT
 KRUS,"Kura Sushi USA, Inc. - Class A Common Stock",NASDAQ Global MarketSM,KRUS
 KRYS,"Krystal Biotech, Inc. - Common Stock",NASDAQ Global Select MarketSM,KRYS
@@ -7439,8 +7436,8 @@ OMCL,"Omnicell, Inc. - Common Stock",NASDAQ Global Select MarketSM,OMCL
 OMDA,"Omada Health, Inc. - Common Stock",NASDAQ Global Select MarketSM,OMDA
 OMER,Omeros Corporation - Common Stock,NASDAQ Global MarketSM,OMER
 OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",NASDAQ Capital Market,OMEX
-OMH,Ohmyhome Limited - Class A Ordinary Shares,NASDAQ Capital Market,OMH
 OMSE,OMS Energy Technologies Inc. - Ordinary Shares,NASDAQ Capital Market,OMSE
+OMSW,Ohmyswift Limited - Class A Ordinary Shares,NASDAQ Capital Market,OMSW
 ON,ON Semiconductor Corporation - Common Stock,NASDAQ Global Select MarketSM,ON
 ONB,Old National Bancorp - Common Stock,NASDAQ Global Select MarketSM,ONB
 ONBPO,"Old National Bancorp - Depositary Shares, Each Representing a 1/40th Interest in a Share of Series C Preferred Stock",NASDAQ Global Select MarketSM,ONBPO
@@ -8065,6 +8062,7 @@ RIME,"Algorhythm Holdings, Inc. - Common Stock",NASDAQ Capital Market,RIME
 RING,iShares MSCI Global Gold Miners ETF,NASDAQ Global MarketSM,RING
 RINT,Russell Investments International Developed Equity ETF,NASDAQ Global MarketSM,RINT
 RIOT,"Riot Platforms, Inc. - Common Stock",NASDAQ Capital Market,RIOT
+RITR,Reitar Logtech Holdings Limited - Class A Ordinary Shares,NASDAQ Capital Market,RITR
 RIVN,"Rivian Automotive, Inc. - Class A Common Stock",NASDAQ Global Select MarketSM,RIVN
 RJET,Republic Airways Holdings Inc. - Common Stock,NASDAQ Global Select MarketSM,RJET
 RKDA,"Arcadia Biosciences, Inc. - Common Stock",NASDAQ Capital Market,RKDA
@@ -8347,7 +8345,6 @@ SLBT,SL Science Holding Limited - Ordinary Shares,NASDAQ Global MarketSM,SLBT
 SLDB,Solid Biosciences Inc. - Common Stock,NASDAQ Global Select MarketSM,SLDB
 SLDE,"Slide Insurance Holdings, Inc. - Common Stock",NASDAQ Global Select MarketSM,SLDE
 SLDP,"Solid Power, Inc. - Class A Common Stock",NASDAQ Global Select MarketSM,SLDP
-SLDPW,"Solid Power, Inc. - Warrant",NASDAQ Global Select MarketSM,SLDPW
 SLGB,Smart Logistics Global Limited - Class A Ordinary Shares,NASDAQ Capital Market,SLGB
 SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,NASDAQ Capital Market,SLGL
 SLM,SLM Corporation - Common Stock,NASDAQ Global Select MarketSM,SLM
@@ -9388,6 +9385,7 @@ ZURA,Zura Bio Limited - Class A Ordinary shares,NASDAQ Capital Market,ZURA
 ZVRA,"Zevra Therapeutics, Inc.  - Common Stock",NASDAQ Global Select MarketSM,ZVRA
 ZYBT,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,NASDAQ Capital Market,ZYBT
 ZYME,Zymeworks Inc. - Common Stock,NASDAQ Global Select MarketSM,ZYME
+ZYMX,JBDI Holdings Limited - Class A Ordinary Shares,NASDAQ Capital Market,ZYMX
 ZYN,PTL LTD - Class A Ordinary Shares,NASDAQ Capital Market,ZYN
 A,"Agilent Technologies, Inc. Common Stock",NYSE,A
 AA,Alcoa Corporation Common Stock ,NYSE,AA
@@ -11273,6 +11271,7 @@ MXF,"Mexico Fund, Inc. (The) Common Stock",NYSE,MXF
 MYE,"Myers Industries, Inc. Common Stock",NYSE,MYE
 MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock",NYSE,MYI
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",NYSE,MYN
+MYND,"Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",NYSE MKT,MYND
 MYO,Myomo Inc. Common Stock,NYSE MKT,MYO
 MZYX,MOZAYYX Acquisition Corp. Class A Ordinary Shares,NYSE,MZYX
 MZYX.U,"MOZAYYX Acquisition Corp. Units, each consisting of one Class A ordinary share and one-quarter of one redeemable warrant",NYSE,MZYX.U
@@ -11974,6 +11973,7 @@ SM,SM Energy Company Common Stock,NYSE,SM
 SMA,"SmartStop Self Storage REIT, Inc. Common Stock",NYSE,SMA
 SMBK,"SmartFinancial, Inc. Common Stock",NYSE,SMBK
 SMC,Summit Midstream Corporation Common Stock,NYSE,SMC
+SMDS,"DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",NYSE,SMDS
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),NYSE,SMFG
 SMG,Scotts Miracle-Gro Company (The) Common Stock,NYSE,SMG
 SMHB,ETRACS Monthly Pay 2x Leveraged Small Cap High Dividend ETN Series B,NYSE ARCA,SMHB

@@ -8382,18 +8382,6 @@
    ]
   },
   {
-   "symbol": "KDA",
-   "name": "KDA Group Inc.",
-   "exchange": "TSXV",
-   "yahoo_symbol": "KDA.V",
-   "instruments": [
-    {
-     "name": "KDA Group Inc.",
-     "symbol": "KDA"
-    }
-   ]
-  },
-  {
    "symbol": "KEEK",
    "name": "KEEK Social Inc.",
    "exchange": "TSXV",
@@ -10066,6 +10054,18 @@
     {
      "name": "Mirasol Resources Ltd.",
      "symbol": "MRZ"
+    }
+   ]
+  },
+  {
+   "symbol": "MIA",
+   "name": "Mista Resources Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "MIA.V",
+   "instruments": [
+    {
+     "name": "Mista Resources Inc.",
+     "symbol": "MIA"
     }
    ]
   },
@@ -49560,24 +49560,6 @@
    "yahoo_symbol": "AFEM"
   },
   {
-   "symbol": "AFJK",
-   "name": "Aimei Health Technology Co., Ltd - Ordinary Share",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "AFJK"
-  },
-  {
-   "symbol": "AFJKR",
-   "name": "Aimei Health Technology Co., Ltd - Right",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "AFJKR"
-  },
-  {
-   "symbol": "AFJKU",
-   "name": "Aimei Health Technology Co., Ltd - Unit",
-   "exchange": "NASDAQ Global MarketSM",
-   "yahoo_symbol": "AFJKU"
-  },
-  {
    "symbol": "AFOS",
    "name": "ARS Focused Opportunity Strategy ETF",
    "exchange": "NASDAQ Global MarketSM",
@@ -52504,12 +52486,6 @@
    "name": "Bank First Corporation - Common Stock",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "BFC"
-  },
-  {
-   "symbol": "BFLR",
-   "name": "BlueFlare, Inc. - Common Stock",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "BFLR"
   },
   {
    "symbol": "BFLX",
@@ -58986,6 +58962,12 @@
    "yahoo_symbol": "EYPT"
   },
   {
+   "symbol": "EZAI",
+   "name": "AlphaDroid NextGen Defensive Momentum ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "EZAI"
+  },
+  {
    "symbol": "EZGO",
    "name": "EZGO Technologies Ltd. - Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
@@ -59008,6 +58990,12 @@
    "name": "AlphaDroid Defensive Sector Rotation ETF",
    "exchange": "NASDAQ Global MarketSM",
    "yahoo_symbol": "EZRO"
+  },
+  {
+   "symbol": "EZSX",
+   "name": "AlphaDroid Sweet 16 Stocks \u0026 Defensive Asset Rotation ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "EZSX"
   },
   {
    "symbol": "FA",
@@ -64812,12 +64800,6 @@
    "yahoo_symbol": "JAZZ"
   },
   {
-   "symbol": "JBDI",
-   "name": "JBDI Holdings Limited - Class A Ordinary Shares",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "JBDI"
-  },
-  {
    "symbol": "JBHT",
    "name": "J.B. Hunt Transport Services, Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
@@ -65581,7 +65563,7 @@
   },
   {
    "symbol": "KRSA",
-   "name": "Korsana Biosciences, Inc. - Common Stock",
+   "name": "Korsana Biosciences, Inc. - Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "KRSA"
   },
@@ -70548,16 +70530,16 @@
    "yahoo_symbol": "OMEX"
   },
   {
-   "symbol": "OMH",
-   "name": "Ohmyhome Limited - Class A Ordinary Shares",
-   "exchange": "NASDAQ Capital Market",
-   "yahoo_symbol": "OMH"
-  },
-  {
    "symbol": "OMSE",
    "name": "OMS Energy Technologies Inc. - Ordinary Shares",
    "exchange": "NASDAQ Capital Market",
    "yahoo_symbol": "OMSE"
+  },
+  {
+   "symbol": "OMSW",
+   "name": "Ohmyswift Limited - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "OMSW"
   },
   {
    "symbol": "ON",
@@ -74304,6 +74286,12 @@
    "yahoo_symbol": "RIOT"
   },
   {
+   "symbol": "RITR",
+   "name": "Reitar Logtech Holdings Limited - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "RITR"
+  },
+  {
    "symbol": "RIVN",
    "name": "Rivian Automotive, Inc. - Class A Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
@@ -75994,12 +75982,6 @@
    "name": "Solid Power, Inc. - Class A Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "SLDP"
-  },
-  {
-   "symbol": "SLDPW",
-   "name": "Solid Power, Inc. - Warrant",
-   "exchange": "NASDAQ Global Select MarketSM",
-   "yahoo_symbol": "SLDPW"
   },
   {
    "symbol": "SLGB",
@@ -82240,6 +82222,12 @@
    "name": "Zymeworks Inc. - Common Stock",
    "exchange": "NASDAQ Global Select MarketSM",
    "yahoo_symbol": "ZYME"
+  },
+  {
+   "symbol": "ZYMX",
+   "name": "JBDI Holdings Limited - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ZYMX"
   },
   {
    "symbol": "ZYN",
@@ -93552,6 +93540,12 @@
    "yahoo_symbol": "MYN"
   },
   {
+   "symbol": "MYND",
+   "name": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",
+   "exchange": "NYSE MKT",
+   "yahoo_symbol": "MYND"
+  },
+  {
    "symbol": "MYO",
    "name": "Myomo Inc. Common Stock",
    "exchange": "NYSE MKT",
@@ -97756,6 +97750,12 @@
    "name": "Summit Midstream Corporation Common Stock",
    "exchange": "NYSE",
    "yahoo_symbol": "SMC"
+  },
+  {
+   "symbol": "SMDS",
+   "name": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",
+   "exchange": "NYSE",
+   "yahoo_symbol": "SMDS"
   },
   {
    "symbol": "SMFG",
