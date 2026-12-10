@@ -1,0 +1,96 @@
+{
+ "added": [
+  {
+   "symbol": "BHAI",
+   "name": "BHAV Acquisition Corp II - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BHAI"
+  },
+  {
+   "symbol": "BHAIR",
+   "name": "BHAV Acquisition Corp II - Rights",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BHAIR"
+  },
+  {
+   "symbol": "CAGQ",
+   "name": "Calamos Nasdaq Autocallable Growth ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CAGQ"
+  },
+  {
+   "symbol": "CCLO",
+   "name": "Carbon Collective Long Horizon Core Equity ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CCLO"
+  },
+  {
+   "symbol": "TLWR",
+   "name": "Talawar Tx Inc. - Common stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "TLWR"
+  },
+  {
+   "symbol": "TRLN",
+   "name": "Treeline Biosciences, Inc.  - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "TRLN"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "ASPCU",
+   "name": "A SPAC III Acquisition Corp. - Unit",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ASPCU"
+  },
+  {
+   "symbol": "LAB",
+   "name": "Standard BioTools Inc. - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "LAB"
+  },
+  {
+   "symbol": "AVR",
+   "name": "Avaron Mining Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "AVR.V",
+   "instruments": [
+    {
+     "name": "Avaron Mining Corp.",
+     "symbol": "AVR"
+    }
+   ]
+  },
+  {
+   "symbol": "ASPC",
+   "name": "A SPAC III Acquisition Corp. - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ASPC"
+  },
+  {
+   "symbol": "COLT",
+   "name": "Colt Silver Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "COLT.V",
+   "instruments": [
+    {
+     "name": "Colt Silver Corp.",
+     "symbol": "COLT"
+    }
+   ]
+  },
+  {
+   "symbol": "ASPCR",
+   "name": "A SPAC III Acquisition Corp. - Right",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ASPCR"
+  },
+  {
+   "symbol": "JATT",
+   "name": "JATT II Acquisition Corp - Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "JATT"
+  }
+ ]
+}
