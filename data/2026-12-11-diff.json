@@ -1,0 +1,180 @@
+{
+ "added": [
+  {
+   "symbol": "NSR",
+   "name": "North Shield Minerals Ltd.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "NSR.V",
+   "instruments": [
+    {
+     "name": "North Shield Minerals Ltd.",
+     "symbol": "NSR"
+    }
+   ]
+  },
+  {
+   "symbol": "ACOR",
+   "name": "Allspring Large Cap Core Fund",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ACOR"
+  },
+  {
+   "symbol": "ACTU",
+   "name": "Actuate Therapeutics, Inc. - Common stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ACTU"
+  },
+  {
+   "symbol": "AOMC",
+   "name": "American Ocean Minerals Corporation - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "AOMC"
+  },
+  {
+   "symbol": "APLG",
+   "name": "Allspring Premier Large Company Growth Fund",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "APLG"
+  },
+  {
+   "symbol": "BWEM",
+   "name": "Brickworks Extended Market ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BWEM"
+  },
+  {
+   "symbol": "DRTG",
+   "name": "WisdomTree Structured Gold Fund",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "DRTG"
+  },
+  {
+   "symbol": "DRTU",
+   "name": "WisdomTree Unconstrained Defined Outcome Fund",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "DRTU"
+  },
+  {
+   "symbol": "DRTW",
+   "name": "WisdomTree U.S. Core Defined Outcome Fund",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "DRTW"
+  },
+  {
+   "symbol": "GVAI",
+   "name": "Goodvision AI Holding Limited - Class A Ordinary shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "GVAI"
+  },
+  {
+   "symbol": "HWHY",
+   "name": "Hotchkis \u0026 Wiley High Yield Fund",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "HWHY"
+  },
+  {
+   "symbol": "NACB",
+   "name": "National Capital Bancorp, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "NACB"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "ALISU",
+   "name": "Calisa Acquisition Corp - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ALISU"
+  },
+  {
+   "symbol": "ACTU",
+   "name": "Actuate Therapeutics, Inc. - Common stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ACTU"
+  },
+  {
+   "symbol": "ALIS",
+   "name": "Calisa Acquisition Corp - Ordinary shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ALIS"
+  },
+  {
+   "symbol": "CPL",
+   "name": "Copper Lake Resources Ltd.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "CPL.V",
+   "instruments": [
+    {
+     "name": "Copper Lake Resources Ltd.",
+     "symbol": "CPL"
+    }
+   ]
+  },
+  {
+   "symbol": "ALISR",
+   "name": "Calisa Acquisition Corp - Right",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ALISR"
+  },
+  {
+   "symbol": "HL$B",
+   "name": "Hecla Mining Company Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "HL$B"
+  },
+  {
+   "symbol": "DSX.W",
+   "name": "Diana Shipping inc. Warrants",
+   "exchange": "NYSE",
+   "yahoo_symbol": "DSX.W"
+  },
+  {
+   "symbol": "MYMF",
+   "name": "State Street My2026 Municipal Bond ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "MYMF"
+  },
+  {
+   "symbol": "TGHL",
+   "name": "The GrowHub Limited - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "TGHL"
+  },
+  {
+   "symbol": "OMEX",
+   "name": "Odyssey Marine Exploration, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "OMEX"
+  },
+  {
+   "symbol": "RPID",
+   "name": "Rapid Micro Biosystems, Inc. - Class A Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "RPID"
+  },
+  {
+   "symbol": "MYCF",
+   "name": "State Street My2026 Corporate Bond ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "MYCF"
+  },
+  {
+   "symbol": "BURU",
+   "name": "Nuburu, Inc. Common Stock",
+   "exchange": "NYSE MKT",
+   "yahoo_symbol": "BURU"
+  },
+  {
+   "symbol": "INV",
+   "name": "Innventure, Inc. - Common Stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "INV"
+  },
+  {
+   "symbol": "REFR",
+   "name": "Research Frontiers Incorporated - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "REFR"
+  }
+ ]
+}
