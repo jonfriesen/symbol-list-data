@@ -1,0 +1,150 @@
+{
+ "added": [
+  {
+   "symbol": "WATR",
+   "name": "Current Water Technologies Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "WATR.V",
+   "instruments": [
+    {
+     "name": "Current Water Technologies Inc.",
+     "symbol": "WATR"
+    }
+   ]
+  },
+  {
+   "symbol": "TKZ",
+   "name": "Terravik Metals Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "TKZ.V",
+   "instruments": [
+    {
+     "name": "Terravik Metals Corp.",
+     "symbol": "TKZ"
+    }
+   ]
+  },
+  {
+   "symbol": "GAL",
+   "name": "Galantas Gold Corporation",
+   "exchange": "TSX",
+   "yahoo_symbol": "GAL.TO",
+   "instruments": [
+    {
+     "name": "Galantas Gold Corp",
+     "symbol": "GAL"
+    }
+   ]
+  },
+  {
+   "symbol": "CAPN",
+   "name": "Cayson Acquisition Corp - Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "CAPN"
+  },
+  {
+   "symbol": "CAPNR",
+   "name": "Cayson Acquisition Corp - Right",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "CAPNR"
+  },
+  {
+   "symbol": "CAPNU",
+   "name": "Cayson Acquisition Corp - Units",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "CAPNU"
+  },
+  {
+   "symbol": "NTAQ",
+   "name": "KRAKacquisition Corp - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "NTAQ"
+  },
+  {
+   "symbol": "NTAQU",
+   "name": "KRAKacquisition Corp - Unit",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "NTAQU"
+  },
+  {
+   "symbol": "NTAQW",
+   "name": "KRAKacquisition Corp - Warrants",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "NTAQW"
+  },
+  {
+   "symbol": "WNTN",
+   "name": "Winton Managed Futures ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "WNTN"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "CAPNR",
+   "name": "Cayson Acquisition Corp - Right",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CAPNR"
+  },
+  {
+   "symbol": "KRAQU",
+   "name": "KRAKacquisition Corp - Unit",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "KRAQU"
+  },
+  {
+   "symbol": "CAPN",
+   "name": "Cayson Acquisition Corp - Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CAPN"
+  },
+  {
+   "symbol": "CAPNU",
+   "name": "Cayson Acquisition Corp - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "CAPNU"
+  },
+  {
+   "symbol": "KRAQ",
+   "name": "KRAKacquisition Corp - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "KRAQ"
+  },
+  {
+   "symbol": "KRAQW",
+   "name": "KRAKacquisition Corp - Warrants",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "KRAQW"
+  },
+  {
+   "symbol": "GAL",
+   "name": "Galantas Gold Corporation",
+   "exchange": "TSXV",
+   "yahoo_symbol": "GAL.V",
+   "instruments": [
+    {
+     "name": "Galantas Gold Corporation",
+     "symbol": "GAL"
+    }
+   ]
+  },
+  {
+   "symbol": "LKY",
+   "name": "Lucky Minerals Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "LKY.V",
+   "instruments": [
+    {
+     "name": "Lucky Minerals Inc.",
+     "symbol": "LKY"
+    }
+   ]
+  },
+  {
+   "symbol": "IBTG",
+   "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IBTG"
+  }
+ ]
+}
