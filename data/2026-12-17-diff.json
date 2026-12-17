@@ -1,0 +1,60 @@
+{
+ "added": [
+  {
+   "symbol": "GOWC.P",
+   "name": "Can-Gow Capital Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "GOWC.P.V",
+   "instruments": [
+    {
+     "name": "Can-Gow Capital Inc.",
+     "symbol": "GOWC.P"
+    }
+   ]
+  },
+  {
+   "symbol": "JUSE",
+   "name": "JPMorgan U.S. Analyst ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "JUSE"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "RVMDW",
+   "name": "Revolution Medicines, Inc. - Warrant",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "RVMDW"
+  },
+  {
+   "symbol": "PFFL",
+   "name": "ETRACS 2xMonthly Pay Leveraged Preferred Stock Index ETN due September 25, 2048",
+   "exchange": "NYSE ARCA",
+   "yahoo_symbol": "PFFL"
+  },
+  {
+   "symbol": "BSJQ",
+   "name": "Invesco BulletShares 2026 High Yield Corporate Bond ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BSJQ"
+  },
+  {
+   "symbol": "BSCQ",
+   "name": "Invesco BulletShares 2026 Corporate Bond ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BSCQ"
+  },
+  {
+   "symbol": "BSMQ",
+   "name": "Invesco BulletShares 2026 Municipal Bond ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BSMQ"
+  },
+  {
+   "symbol": "SMHB",
+   "name": "ETRACS Monthly Pay 2x Leveraged Small Cap High Dividend ETN Series B",
+   "exchange": "NYSE ARCA",
+   "yahoo_symbol": "SMHB"
+  }
+ ]
+}
