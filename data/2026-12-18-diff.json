@@ -1,0 +1,96 @@
+{
+ "added": [
+  {
+   "symbol": "AQM",
+   "name": "Aquitaine Metals Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "AQM.V",
+   "instruments": [
+    {
+     "name": "Aquitaine Metals Corp.",
+     "symbol": "AQM"
+    }
+   ]
+  },
+  {
+   "symbol": "WTWO",
+   "name": "W2 Critical Minerals Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "WTWO.V",
+   "instruments": [
+    {
+     "name": "W2 Critical Minerals Corp.",
+     "symbol": "WTWO"
+    }
+   ]
+  },
+  {
+   "symbol": "BELW",
+   "name": "Airo Bellwether ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BELW"
+  },
+  {
+   "symbol": "FFM",
+   "name": "Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "FFM"
+  },
+  {
+   "symbol": "LARSU",
+   "name": "Laris Growth Acquisition Corp. - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "LARSU"
+  },
+  {
+   "symbol": "RW",
+   "name": "Rainwater Equity ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "RW"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "IRDM",
+   "name": "Iridium Communications Inc - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "IRDM"
+  },
+  {
+   "symbol": "GRF",
+   "name": "Green Rise Foods Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "GRF.V",
+   "instruments": [
+    {
+     "name": "Green Rise Foods Inc.",
+     "symbol": "GRF"
+    }
+   ]
+  },
+  {
+   "symbol": "AYTU",
+   "name": "Aytu BioPharma, Inc.  - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "AYTU"
+  },
+  {
+   "symbol": "TRIB",
+   "name": "Trinity Biotech plc - American Depositary Shares",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "TRIB"
+  },
+  {
+   "symbol": "BDCZ",
+   "name": "ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041",
+   "exchange": "NYSE ARCA",
+   "yahoo_symbol": "BDCZ"
+  },
+  {
+   "symbol": "UCIB",
+   "name": "ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038",
+   "exchange": "NYSE ARCA",
+   "yahoo_symbol": "UCIB"
+  }
+ ]
+}
