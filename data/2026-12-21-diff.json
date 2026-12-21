@@ -1,0 +1,90 @@
+{
+ "added": [
+  {
+   "symbol": "ANGG",
+   "name": "SEI Ang Research Enhanced U.S. Large Cap Growth ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ANGG"
+  },
+  {
+   "symbol": "ANGV",
+   "name": "SEI Ang Research Enhanced U.S. Large Cap Value ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "ANGV"
+  },
+  {
+   "symbol": "MITT$D",
+   "name": "TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "MITT$D"
+  },
+  {
+   "symbol": "MITT$E",
+   "name": "TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "MITT$E"
+  },
+  {
+   "symbol": "NTZ",
+   "name": "Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)",
+   "exchange": "NYSE",
+   "yahoo_symbol": "NTZ"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "CHMI",
+   "name": "Cherry Hill Mortgage Investment Corporation Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "CHMI"
+  },
+  {
+   "symbol": "LAWR",
+   "name": "Robot Consulting Co., Ltd. - ADS",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "LAWR"
+  },
+  {
+   "symbol": "GLCR",
+   "name": "GlacierShares Nasdaq Iceland ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "GLCR"
+  },
+  {
+   "symbol": "CHMI$A",
+   "name": "Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "CHMI$A"
+  },
+  {
+   "symbol": "LRE",
+   "name": "Lead Real Estate Co., Ltd - American Depositary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "LRE"
+  },
+  {
+   "symbol": "SEPQ",
+   "name": "STF Tactical Growth \u0026 Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "SEPQ"
+  },
+  {
+   "symbol": "TUG",
+   "name": "STF Tactical Growth ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "TUG"
+  },
+  {
+   "symbol": "MKTX",
+   "name": "MarketAxess Holdings, Inc. - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "MKTX"
+  },
+  {
+   "symbol": "CHMI$B",
+   "name": "Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "CHMI$B"
+  }
+ ]
+}
