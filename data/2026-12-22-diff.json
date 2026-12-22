@@ -1,0 +1,92 @@
+{
+ "added": [
+  {
+   "symbol": "GOFL",
+   "name": "Goldflare Exploration Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "GOFL.V",
+   "instruments": [
+    {
+     "name": "Goldflare Exploration Inc.",
+     "symbol": "GOFL"
+    }
+   ]
+  },
+  {
+   "symbol": "CHEM",
+   "name": "Chemtrade Inc.",
+   "exchange": "TSX",
+   "yahoo_symbol": "CHEM.TO",
+   "instruments": [
+    {
+     "name": "Chemtrade Logistc Un",
+     "symbol": "CHEM"
+    },
+    {
+     "name": "Chemtrade LgstIc 7Db",
+     "symbol": "CHEM.DB.I"
+    }
+   ]
+  },
+  {
+   "symbol": "AATD",
+   "name": "Serapha Bio, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "AATD"
+  },
+  {
+   "symbol": "EGGZ",
+   "name": "NestYield Active Treasury Income ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "EGGZ"
+  },
+  {
+   "symbol": "ENGY",
+   "name": "Expion Energy, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ENGY"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "XPON",
+   "name": "Expion Energy, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "XPON"
+  },
+  {
+   "symbol": "ADSEW",
+   "name": "ADS-TEC ENERGY PLC - Warrant",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "ADSEW"
+  },
+  {
+   "symbol": "BOLD",
+   "name": "Serapha Bio, Inc. - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "BOLD"
+  },
+  {
+   "symbol": "CRIS",
+   "name": "Curis, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "CRIS"
+  },
+  {
+   "symbol": "CHE.DB.I",
+   "name": "Chemtrade Logistics Income Fund",
+   "exchange": "TSX",
+   "yahoo_symbol": "CHE.DB.I.TO",
+   "instruments": [
+    {
+     "name": "Chemtrade LgstIc 7Db",
+     "symbol": "CHE.DB.I"
+    },
+    {
+     "name": "Chemtrade Logistc Un",
+     "symbol": "CHE.UN"
+    }
+   ]
+  }
+ ]
+}
