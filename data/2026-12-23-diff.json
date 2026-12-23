@@ -1,0 +1,102 @@
+{
+ "added": [
+  {
+   "symbol": "COLT",
+   "name": "Colt Silver Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "COLT.V",
+   "instruments": [
+    {
+     "name": "Colt Silver Corp.",
+     "symbol": "COLT"
+    }
+   ]
+  },
+  {
+   "symbol": "LCC",
+   "name": "Libra Copper Corporation",
+   "exchange": "TSXV",
+   "yahoo_symbol": "LCC.V",
+   "instruments": [
+    {
+     "name": "Libra Copper Corporation",
+     "symbol": "LCC"
+    }
+   ]
+  },
+  {
+   "symbol": "ENA",
+   "name": "Enablence Technologies Inc.",
+   "exchange": "TSX",
+   "yahoo_symbol": "ENA.TO",
+   "instruments": [
+    {
+     "name": "Enablence Tech Inc",
+     "symbol": "ENA"
+    }
+   ]
+  },
+  {
+   "symbol": "QNDB",
+   "name": "State Street Nasdaq 100 Laddered 10% Buffer ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "QNDB"
+  },
+  {
+   "symbol": "QNDP",
+   "name": "State Street Nasdaq Equity Premium Yield ETF",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "QNDP"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "ECCC",
+   "name": "Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031",
+   "exchange": "NYSE",
+   "yahoo_symbol": "ECCC"
+  },
+  {
+   "symbol": "CSTE",
+   "name": "Caesarstone Ltd. - Ordinary Shares",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "CSTE"
+  },
+  {
+   "symbol": "ENA",
+   "name": "Enablence Technologies Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "ENA.V",
+   "instruments": [
+    {
+     "name": "Enablence Technologies Inc.",
+     "symbol": "ENA"
+    }
+   ]
+  },
+  {
+   "symbol": "BKM",
+   "name": "Pacific Booker Minerals Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "BKM.V",
+   "instruments": [
+    {
+     "name": "Pacific Booker Minerals Inc.",
+     "symbol": "BKM"
+    }
+   ]
+  },
+  {
+   "symbol": "LCFS",
+   "name": "Tidewater Renewables Ltd.",
+   "exchange": "TSX",
+   "yahoo_symbol": "LCFS.TO",
+   "instruments": [
+    {
+     "name": "Tidewater Renew",
+     "symbol": "LCFS"
+    }
+   ]
+  }
+ ]
+}
