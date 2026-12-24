@@ -1,0 +1,176 @@
+{
+ "added": [
+  {
+   "symbol": "RNTX",
+   "name": "Rent X Residential Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "RNTX.V",
+   "instruments": [
+    {
+     "name": "Rent X Residential Corp.",
+     "symbol": "RNTX"
+    }
+   ]
+  },
+  {
+   "symbol": "BEP",
+   "name": "Brookfield Renewable Partners Inc.",
+   "exchange": "TSX",
+   "yahoo_symbol": "BEP.TO",
+   "instruments": [
+    {
+     "name": "Brookfld Renew LP Un",
+     "symbol": "BEP"
+    }
+   ]
+  },
+  {
+   "symbol": "BEPF.PR.M",
+   "name": "Brookfield Renewable Partners L.P.",
+   "exchange": "TSX",
+   "yahoo_symbol": "BEPF.PR.M.TO",
+   "instruments": [
+    {
+     "name": "Brookfield RenewPr13",
+     "symbol": "BEPF.PR.M"
+    },
+    {
+     "name": "Brookfield RenewPr18",
+     "symbol": "BEPF.PR.R"
+    },
+    {
+     "name": "Brookfld Renew P 19",
+     "symbol": "BEPF.PR.S"
+    }
+   ]
+  },
+  {
+   "symbol": "IPXX",
+   "name": "Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXX"
+  },
+  {
+   "symbol": "IPXXU",
+   "name": "Inflection Point Mach X Bleichroeder Corp - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXXU"
+  },
+  {
+   "symbol": "IPXXW",
+   "name": "Inflection Point Mach X Bleichroeder Corp - Warrant",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "IPXXW"
+  },
+  {
+   "symbol": "OAKH",
+   "name": "Oak Hill Bio Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "OAKH"
+  },
+  {
+   "symbol": "BEPF$A",
+   "name": "Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BEPF$A"
+  },
+  {
+   "symbol": "RWT$B",
+   "name": "Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "RWT$B"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "BCCQ",
+   "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BCCQ"
+  },
+  {
+   "symbol": "BEPC",
+   "name": "Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BEPC"
+  },
+  {
+   "symbol": "CABO",
+   "name": "Cable One, Inc. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "CABO"
+  },
+  {
+   "symbol": "BRAG",
+   "name": "Bragg Gaming Group Inc. - Common Shares",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "BRAG"
+  },
+  {
+   "symbol": "BEP$A",
+   "name": "Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",
+   "exchange": "NYSE",
+   "yahoo_symbol": "BEP$A"
+  },
+  {
+   "symbol": "BCCQW",
+   "name": "Bleichroeder Acquisition Corp. III - Warrant",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BCCQW"
+  },
+  {
+   "symbol": "BEPC",
+   "name": "Brookfield Renewable Corporation",
+   "exchange": "TSX",
+   "yahoo_symbol": "BEPC.TO",
+   "instruments": [
+    {
+     "name": "Brookfld RenewA ExSV",
+     "symbol": "BEPC"
+    }
+   ]
+  },
+  {
+   "symbol": "BCCQU",
+   "name": "Bleichroeder Acquisition Corp. III - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "BCCQU"
+  },
+  {
+   "symbol": "BEP.PR.M",
+   "name": "Brookfield Renewable Partners L.P.",
+   "exchange": "TSX",
+   "yahoo_symbol": "BEP.PR.M.TO",
+   "instruments": [
+    {
+     "name": "Brookfield RenewPr13",
+     "symbol": "BEP.PR.M"
+    },
+    {
+     "name": "Brookfield RenewPr18",
+     "symbol": "BEP.PR.R"
+    },
+    {
+     "name": "Brookfld Renew P 19",
+     "symbol": "BEP.PR.S"
+    },
+    {
+     "name": "Brookfld Renew LP Un",
+     "symbol": "BEP.UN"
+    }
+   ]
+  },
+  {
+   "symbol": "RACC",
+   "name": "Research Alliance Corporation III - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "RACC"
+  },
+  {
+   "symbol": "LVWR",
+   "name": "LiveWire Group, Inc. Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "LVWR"
+  }
+ ]
+}
