@@ -1,0 +1,54 @@
+{
+ "added": [
+  {
+   "symbol": "AXMVV",
+   "name": "Axiom Solutions International, Inc. - Common Stock When Issued",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "AXMVV"
+  },
+  {
+   "symbol": "FLEXV",
+   "name": "Flex Ltd. - Ex Distribution When Issued Ordinary Shares",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "FLEXV"
+  },
+  {
+   "symbol": "MTXL",
+   "name": "Eos SENOLYTIX, Inc.  - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "MTXL"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "FVNNU",
+   "name": "Future Vision II Acquisition Corporation - Units",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "FVNNU"
+  },
+  {
+   "symbol": "UPLD",
+   "name": "Upland Software, Inc. - Common Stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "UPLD"
+  },
+  {
+   "symbol": "NXGLW",
+   "name": "NexGel, Inc - Warrant",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "NXGLW"
+  },
+  {
+   "symbol": "CPAC",
+   "name": "Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares)",
+   "exchange": "NYSE",
+   "yahoo_symbol": "CPAC"
+  },
+  {
+   "symbol": "PULM",
+   "name": "Pulmatrix, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "PULM"
+  }
+ ]
+}
