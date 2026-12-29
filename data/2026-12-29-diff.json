@@ -1,0 +1,120 @@
+{
+ "added": [
+  {
+   "symbol": "KBR.V",
+   "name": "KBR, Inc. Common Stock When-Issued",
+   "exchange": "NYSE",
+   "yahoo_symbol": "KBR.V"
+  },
+  {
+   "symbol": "TZIC.V",
+   "name": "Trinzic, Inc. Common Stock When-Issued",
+   "exchange": "NYSE",
+   "yahoo_symbol": "TZIC.V"
+  },
+  {
+   "symbol": "AMBX",
+   "name": "Ambros Therapeutics, Inc.  - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "AMBX"
+  },
+  {
+   "symbol": "EIGQ",
+   "name": "EigenQ Holdings, Inc. - Common Stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "EIGQ"
+  },
+  {
+   "symbol": "EIGQW",
+   "name": "EigenQ Holdings, Inc. - Warrants",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "EIGQW"
+  },
+  {
+   "symbol": "GLTK",
+   "name": "GlobalTech Corporation - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "GLTK"
+  },
+  {
+   "symbol": "HTI",
+   "name": "High-Trend International Group - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "HTI"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "HTCO",
+   "name": "High-Trend International Group - Class A Ordinary Shares",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "HTCO"
+  },
+  {
+   "symbol": "HOWL",
+   "name": "Werewolf Therapeutics, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "HOWL"
+  },
+  {
+   "symbol": "SMTI",
+   "name": "Sanara MedTech Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "SMTI"
+  },
+  {
+   "symbol": "RM",
+   "name": "Roxmore Resources Inc.",
+   "exchange": "TSX",
+   "yahoo_symbol": "RM.TO",
+   "instruments": [
+    {
+     "name": "Roxmore Resources In",
+     "symbol": "RM"
+    }
+   ]
+  },
+  {
+   "symbol": "RWAYL",
+   "name": "Runway Growth Finance Corp. - 7.50% Notes due 2027",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "RWAYL"
+  },
+  {
+   "symbol": "FBLG",
+   "name": "FibroBiologics, Inc. - Common Stock",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "FBLG"
+  },
+  {
+   "symbol": "SVAQU",
+   "name": "Silicon Valley Acquisition Corp. - Units",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "SVAQU"
+  },
+  {
+   "symbol": "VRNS",
+   "name": "Varonis Systems, Inc. - Common Stock",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "VRNS"
+  },
+  {
+   "symbol": "SLND.W",
+   "name": "Southland Holdings, Inc. Warrants",
+   "exchange": "NYSE MKT",
+   "yahoo_symbol": "SLND.W"
+  },
+  {
+   "symbol": "SVAQ",
+   "name": "Silicon Valley Acquisition Corp. - Class A Ordinary Shares",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "SVAQ"
+  },
+  {
+   "symbol": "SVAQW",
+   "name": "Silicon Valley Acquisition Corp. - Warrants",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "SVAQW"
+  }
+ ]
+}
