@@ -1,0 +1,40 @@
+{
+ "removed": [
+  {
+   "symbol": "OCCIN",
+   "name": "OFS Credit Company, Inc. - 5.25% Series E Term Preferred Stock Due 2026",
+   "exchange": "NASDAQ Capital Market",
+   "yahoo_symbol": "OCCIN"
+  },
+  {
+   "symbol": "RILYG",
+   "name": "BRC Group Holdings, Inc. - 5.00% Senior Notes due 2026",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "RILYG"
+  },
+  {
+   "symbol": "NSLRL",
+   "name": "Neostellar Capital Corp. - 6.00% Notes due 2026",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "NSLRL"
+  },
+  {
+   "symbol": "LOCL",
+   "name": "Local Bounti Corporation Common Stock",
+   "exchange": "NYSE",
+   "yahoo_symbol": "LOCL"
+  },
+  {
+   "symbol": "MFICL",
+   "name": "MidCap Financial Investment Corporation - 8.00% Notes due 2028",
+   "exchange": "NASDAQ Global Select MarketSM",
+   "yahoo_symbol": "MFICL"
+  },
+  {
+   "symbol": "SCCD",
+   "name": "Sachem Capital Corp. 6.00% Notes due 2026",
+   "exchange": "NYSE MKT",
+   "yahoo_symbol": "SCCD"
+  }
+ ]
+}
