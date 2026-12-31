@@ -1,0 +1,58 @@
+{
+ "added": [
+  {
+   "symbol": "CRWN",
+   "name": "Crown Capital Partners Inc.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "CRWN.V",
+   "instruments": [
+    {
+     "name": "Crown Capital Partners Inc.",
+     "symbol": "CRWN"
+    },
+    {
+     "name": "Crown Capital Partners Inc. db31Dec2027",
+     "symbol": "CRWN.NT"
+    }
+   ]
+  },
+  {
+   "symbol": "IMC",
+   "name": "Ibero Mining Corp.",
+   "exchange": "TSXV",
+   "yahoo_symbol": "IMC.V",
+   "instruments": [
+    {
+     "name": "Ibero Mining Corp.",
+     "symbol": "IMC"
+    }
+   ]
+  },
+  {
+   "symbol": "LGCY",
+   "name": "Legacy Education Inc. - Common Stock",
+   "exchange": "NASDAQ Global MarketSM",
+   "yahoo_symbol": "LGCY"
+  }
+ ],
+ "removed": [
+  {
+   "symbol": "LGCY",
+   "name": "Legacy Education Inc. Common Stock",
+   "exchange": "NYSE MKT",
+   "yahoo_symbol": "LGCY"
+  },
+  {
+   "symbol": "PINV",
+   "name": "Purpose Global Innovators Fund",
+   "exchange": "TSX",
+   "yahoo_symbol": "PINV.TO",
+   "instruments": [
+    {
+     "name": "Purpose GlblInnovatr",
+     "symbol": "PINV"
+    }
+   ]
+  }
+ ]
+}
